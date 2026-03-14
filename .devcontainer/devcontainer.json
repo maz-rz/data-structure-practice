@@ -12,7 +12,6 @@
        "extensions": [
          "streetsidesoftware.code-spell-checker",
          "llvm-vs-code-extensions.vscode-clangd",
-         "twxs.cmake",
          "ms-vscode.cmake-tools",
          "github.vscode-pull-request-github",
          "eamodio.gitlens"
