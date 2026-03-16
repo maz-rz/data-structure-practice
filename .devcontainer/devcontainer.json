@@ -2,10 +2,11 @@
 // README at: https://github.com/devcontainers/templates/tree/main/src/cpp
 {
     "name": "C++_dev",
-    "build": {
-        "dockerfile": "Dockerfile"
-    },
-
+    "build": {"dockerfile": "Dockerfile"},
+    "runArgs": [
+        "--memory=14g",
+        "--memory-reservation=12g"
+      ],
    "customizations": {
      "vscode": {
        "settings": {},
